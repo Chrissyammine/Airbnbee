@@ -42,10 +42,14 @@ The project focuses on frontend functionality and user interface, simulating cor
 
 ## How to Run the Project
 
-1. Download or clone the repository
-2. Place the project inside a local server environment (XAMPP / WAMP / MAMP)
-3. Open the project in your browser using `localhost`
+This project requires a local PHP server.
 
+1. Install XAMPP
+2. Move the project folder into the `htdocs` directory
+3. Start Apache from the XAMPP control panel
+4. Open your browser and go to:
+   http://localhost/Airbnbee
+   
 ---
 
 ## Author
